@@ -3,7 +3,7 @@ layout: cv
 title: Aapo Jussila's CV
 ---
 # Aapo Jussila
-Programmimg student.
+Programming student.
 
 
 ## Currently
