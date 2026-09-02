@@ -5,6 +5,9 @@ title: Aapo Jussila's CV
 # Aapo Jussila
 Programming student.
 
+## Contact information
+Email: aapo.jussila09@gmail.com
+Phone number: 0406697962
 
 ## Currently
 
