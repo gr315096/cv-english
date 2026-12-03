@@ -7,16 +7,21 @@ Programming student.
 
 ## Contact information
 Email: aapo.jussila09@gmail.com
+
 Phone number: 0406697962
 
 ## Currently
 
 Studying programming
 
-### Specialized in
+### Languages
+Finnish: Native speaker
+English: Fluent
+Swedish: Basic
 
-C# coding and making videogames
-
+### Skills
+C# coding: Decent
+SQL coding: Basic
 
 ### Research interests
 
