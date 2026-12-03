@@ -26,6 +26,6 @@ Videogames and making them
 ## Education
 
 '2025-current'
-Viitaniemi vocational school (Information and communication technologies)
+Gradia Vocational College (Information and Communication Technologies)
 
 
