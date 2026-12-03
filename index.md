@@ -7,7 +7,7 @@ Programming student.
 
 ## Contact information
 Email: aapo.jussila09@gmail.com
-
+Address: Jyväskylä, Eevastiinantie 13
 Phone number: 0406697962
 
 ## Currently
